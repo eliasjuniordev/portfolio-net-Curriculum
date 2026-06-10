@@ -1,0 +1,30 @@
+<footer id="contato" class="py-10 mt-8 bg-[#0e1013]">
+  <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+    
+    <div class="space-y-2 text-center md:text-left">
+      <h3 class="text-2xl font-bold text-[#f4f4f5]">
+        Vamos construir algo <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400">incrível?</span>
+      </h3>
+      <p class="text-sm text-[#8a8a93]">
+        Estou sempre aberto a novas conexões no ecossistema de engenharia.
+      </p>
+    </div>
+
+    <!-- Links Rápidos Grandes -->
+    <div class="flex flex-wrap justify-center gap-4">
+      <a [href]="'mailto:' + seuEmail" class="inline-flex items-center gap-2 bg-[#14161d] border border-[#20232a] hover:border-blue-500/40 text-[#b4b4bb] hover:text-[#f4f4f5] px-5 py-2.5 rounded-xl transition-all text-sm font-medium">
+        E-mail
+      </a>
+      <a [href]="linkLinkedin" target="_blank" class="inline-flex items-center gap-2 bg-[#14161d] border border-[#20232a] hover:border-blue-500/40 text-[#b4b4bb] hover:text-[#f4f4f5] px-5 py-2.5 rounded-xl transition-all text-sm font-medium">
+        LinkedIn
+      </a>
+      <a [href]="linkGithub" target="_blank" class="inline-flex items-center gap-2 bg-[#14161d] border border-[#20232a] hover:border-blue-500/40 text-[#b4b4bb] hover:text-[#f4f4f5] px-5 py-2.5 rounded-xl transition-all text-sm font-medium">
+        GitHub
+      </a>
+    </div>
+
+  </div>
+  <div class="mt-8 pt-8 border-t border-[#1c1e24] text-center text-xs text-[#525866]">
+    <p>&copy; {{ anoAtual }} - Elias Soares. Todos os direitos reservados.</p>
+  </div>
+</footer>
